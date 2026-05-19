@@ -1,0 +1,15 @@
+[Tue, 19 May 2026 09:43:23 +0700] [localhost] [::1] [Warning(2): imagecreatefrompng(): gd-png: libpng warning: iCCP: known incorrect sRGB profile] [FILE: /vendor/vinades/nukeviet/Files/Image.php] [LINE: 215]
+[Tue, 19 May 2026 09:44:12 +0700] [localhost] [::1] [Warning(2): Undefined array key "config"] [FILE: /admin/themes/activatetheme.php] [LINE: 138] [TRACE:]
+#1  LINE: 182   FILE: /admin/index.php
+
+[Tue, 19 May 2026 09:52:15 +0700] [localhost] [::1] [Warning(2): unserialize(): Error at offset 818 of 951 bytes] [FILE: /includes/core/user_functions.php] [LINE: 102] [TRACE:]
+#1  LINE: 345   FILE: /index.php
+#2  LINE: 362   FILE: /modules/news/funcs/main.php
+#3  LINE: 378   FILE: /themes/myabc/theme.php
+#4  LINE: 102   FILE: /includes/core/user_functions.php
+
+[Tue, 19 May 2026 09:52:15 +0700] [localhost] [::1] [Run-time notices(8192): Automatic conversion of false to array is deprecated] [FILE: /includes/core/user_functions.php] [LINE: 103] [TRACE:]
+#1  LINE: 345   FILE: /index.php
+#2  LINE: 362   FILE: /modules/news/funcs/main.php
+#3  LINE: 378   FILE: /themes/myabc/theme.php
+

@@ -1,0 +1,10 @@
+data/cache/*
+data/ip/*
+data/logs/*
+uploads/temp/*
+node_modules/
+vendor/
+*.log
+*.zip
+*.sql
+config.php
